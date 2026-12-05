@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <BestApparel.Control.UseAllThings>Shown: All</BestApparel.Control.UseAllThings>
+    <BestApparel.Control.UseAllThings.Tooltip>Shown all registered things in the whole game</BestApparel.Control.UseAllThings.Tooltip>
+    <BestApparel.Control.UseCraftableThings>Shown: Craftable</BestApparel.Control.UseCraftableThings>
+    <BestApparel.Control.UseCraftableThings.Tooltip>Shown things that only available in the workbench bills</BestApparel.Control.UseCraftableThings.Tooltip>
+
+    <BestApparel.Btn.Defaults>Reset all to default</BestApparel.Btn.Defaults>
+    <BestApparel.Btn.Defaults.Tooltip>Restore every column, filter and sorting priority of this tab to its default state</BestApparel.Btn.Defaults.Tooltip>
+
+    <BestApparel.Btn.Utility.None>None</BestApparel.Btn.Utility.None>
+    <BestApparel.Btn.Utility.Default>Default</BestApparel.Btn.Utility.Default>
+    <BestApparel.Btn.Utility.All>All</BestApparel.Btn.Utility.All>
+
+    <BestApparel.Label.Columns>Visible columns:</BestApparel.Label.Columns>
+    <BestApparel.Label.Columns.Tooltip>Which columns should be displayed in the table</BestApparel.Label.Columns.Tooltip>
+
+    <BestApparel.Label.Sorting>Sorting priorities:</BestApparel.Label.Sorting>
+    <BestApparel.Label.Sorting.Tooltip>Only those stats that are selected in the columns window are displayed here.
+        The slider indicates how high priority (or valuable) this stat is.
+        Stats that have a higher value in smaller values should be inverted.
+        Value '-10' totally excludes stat from sorting.</BestApparel.Label.Sorting.Tooltip>
+
+    <BestApparel.FilterType.Layer>Apparel layers:</BestApparel.FilterType.Layer>
+    <BestApparel.FilterType.Layer.Tooltip>Apparel layer filter:
+        If have any 'ON' state - the thing should contain ALL of it.
+        If have any 'OFF' state - the thing should NOT contain it.</BestApparel.FilterType.Layer.Tooltip>
+
+    <BestApparel.FilterType.BodyPart>Body part groups:</BestApparel.FilterType.BodyPart>
+    <BestApparel.FilterType.BodyPart.Tooltip>Filter by covered body part groups (only groups that exist on the selected race are listed):
+        If have any 'ON' state - the thing must cover ALL of it.
+        If have any 'OFF' state - the thing must NOT cover it. Coverage is expanded, so a FullHead gas mask is excluded by 'eyes' as well.
+        These are groups, not single parts: 'upper head' covers head, skull, brain and ears; 'full head' adds eyes, nose and jaw.</BestApparel.FilterType.BodyPart.Tooltip>
+
+    <BestApparel.FilterType.Category>Category:</BestApparel.FilterType.Category>
+    <BestApparel.FilterType.Category.Tooltip>Thing category filter:
+        If have any 'ON' state - the thing should contain ALL of it.
+        If have any 'OFF' state - the thing should NOT contain it.</BestApparel.FilterType.Category.Tooltip>
+
+    <BestApparel.FilterType.Stuff>Material:</BestApparel.FilterType.Stuff>
+    <BestApparel.FilterType.Stuff.Tooltip>Filter by the material from which it can be made:
+        If have any 'ON' state - only things that can be made from it will be displayed.
+        If have any 'OFF' state - only things that can NOT be made from it will be displayed.</BestApparel.FilterType.Stuff.Tooltip>
+
+    <BestApparel.FilterType.WeaponClass>Weapon class:</BestApparel.FilterType.WeaponClass>
+    <BestApparel.FilterType.WeaponClass.Tooltip>Weapon class filter:
+        If have any 'ON' state - the thing should contain ALL of it.
+        If have any 'OFF' state - the thing should NOT contain it.</BestApparel.FilterType.WeaponClass.Tooltip>
+
+    <BestApparel.WindowTitle.Fitting>Fitting room</BestApparel.WindowTitle.Fitting>
+    <BestApparel.WindowTitle.Fitting.Tooltip>The left panel is a grid of body parts and apparel layers. Different layers on the same body part stack together; free slots are shown in grey.
+        Click a body part header to browse every item that covers it, click a layer row to browse a single slot.
+        Conflicts use the vanilla rule (CanWearTogether) but are evaluated against the loaded colonist's own body:
+        body part groups differ between races, so the same pair can be compatible for one race and not another.
+        Load a colonist first; without one everything is judged as a human and the header turns yellow.
+        Grey items would replace something already worn, and the tooltip names exactly what.</BestApparel.WindowTitle.Fitting.Tooltip>
+    <BestApparel.Label.SelectApparel>Select something from the right -></BestApparel.Label.SelectApparel>
+    <BestApparel.Fitting.Label.BodyPawn>Judging as {0} ({1})</BestApparel.Fitting.Label.BodyPawn>
+    <BestApparel.Fitting.Label.BodyHuman>No colonist selected - judging as a human</BestApparel.Fitting.Label.BodyHuman>
+    <BestApparel.Fitting.Label.SlotFree>free</BestApparel.Fitting.Label.SlotFree>
+    <BestApparel.Fitting.Button.Remove>Remove this item</BestApparel.Fitting.Button.Remove>
+    <BestApparel.Fitting.Button.RemoveAll>clear</BestApparel.Fitting.Button.RemoveAll>
+    <BestApparel.Fitting.Button.RemoveAll.Tooltip>Remove every worn item that covers this body part, on all layers</BestApparel.Fitting.Button.RemoveAll.Tooltip>
+    <BestApparel.Fitting.Button.Clear>Reset all</BestApparel.Fitting.Button.Clear>
+    <BestApparel.Fitting.Button.Clear.Tooltip>Clear the whole fitting set and go back to the human body</BestApparel.Fitting.Button.Clear.Tooltip>
+    <BestApparel.Fitting.Button.FromPawn>From pawn...</BestApparel.Fitting.Button.FromPawn>
+    <BestApparel.Fitting.Button.FromPawn.Tooltip>Load the worn apparel and the body of a colonist. Conflicts are then checked against that colonist's body</BestApparel.Fitting.Button.FromPawn.Tooltip>
+    <BestApparel.Button.Fitting.AddToSlot>+</BestApparel.Button.Fitting.AddToSlot>
+    <BestApparel.Button.Fitting.AddToSlot.Tooltip>Add item to left panel</BestApparel.Button.Fitting.AddToSlot.Tooltip>
+    <BestApparel.Tip.Fitting.SlotOccupied>Adding this item will remove something else</BestApparel.Tip.Fitting.SlotOccupied>
+    <BestApparel.Tip.Fitting.SlotOccupied.Tooltip>Adding this item will replace:</BestApparel.Tip.Fitting.SlotOccupied.Tooltip>
+    <BestApparel.Fitting.Label.Sown>Shown: {0}</BestApparel.Fitting.Label.Sown>
+    <BestApparel.Fitting.Label.Sown.Part>(body part: {0})</BestApparel.Fitting.Label.Sown.Part>
+    <BestApparel.Fitting.Button.Pin>Pin totals</BestApparel.Fitting.Button.Pin>
+    <BestApparel.Fitting.Button.Pin.Tooltip>Pin selected items as letter</BestApparel.Fitting.Button.Pin.Tooltip>
+    <BestApparel.Fitting.Letter.Totals>Fitting</BestApparel.Fitting.Letter.Totals>
+    <BestApparel.Fitting.Letter.Totals.Remove>Remove equipment:</BestApparel.Fitting.Letter.Totals.Remove>
+    <BestApparel.Fitting.Letter.Totals.Add>Add equipment:</BestApparel.Fitting.Letter.Totals.Add>
+
+    <BestApparel.Preset.SaveCurrentAs>Save current...</BestApparel.Preset.SaveCurrentAs>
+    <BestApparel.Preset.SaveCurrent>Save current</BestApparel.Preset.SaveCurrent>
+    <BestApparel.Preset.Remove>Remove</BestApparel.Preset.Remove>
+    <BestApparel.Preset.Override>Override preset '{0}'?</BestApparel.Preset.Override>
+    <BestApparel.Preset.Override.Ok>Override</BestApparel.Preset.Override.Ok>
+    <BestApparel.Preset.Delete>Delete preset '{0}'?</BestApparel.Preset.Delete>
+    <BestApparel.Preset.Delete.Ok>Delete</BestApparel.Preset.Delete.Ok>
+
+    <BestApparel.SettingsCategory>BestApparel</BestApparel.SettingsCategory>
+
+    <BestApparel.Race.Button>Race: {0}</BestApparel.Race.Button>
+    <BestApparel.Race.Button.Tooltip>Which race's body is used to decide wearability and conflicts.
+        Body part groups differ between races, so the same pair of items can be judged differently.
+        Once a colonist is loaded in the fitting room, that colonist wins.</BestApparel.Race.Button.Tooltip>
+
+    <BestApparel.Stat.MeleeAvgDamage>Average damage</BestApparel.Stat.MeleeAvgDamage>
+    <BestApparel.Stat.CE_RangedDamage>Damage (ranged)</BestApparel.Stat.CE_RangedDamage>
+    <BestApparel.Stat.CE_Ammo>Ammo type</BestApparel.Stat.CE_Ammo>
+    <BestApparel.Stat.CeRangedRecoilPattern>Recoil pattern</BestApparel.Stat.CeRangedRecoilPattern>
+    <BestApparel.Stat.CeRangedWarmupTime>Warmup time</BestApparel.Stat.CeRangedWarmupTime>
+    <BestApparel.Stat.CeRangedMuzzleFlashScale>Muzzle flash scale</BestApparel.Stat.CeRangedMuzzleFlashScale>
+    <BestApparel.Stat.CeRangedReloadTime>Reload time</BestApparel.Stat.CeRangedReloadTime>
+    <BestApparel.Stat.CeRangedAmmoSpeed>Ammo Speed</BestApparel.Stat.CeRangedAmmoSpeed>
+
+    <BestApparel.Config.DoNotSortColumns>Do not sort columns</BestApparel.Config.DoNotSortColumns>
+    <BestApparel.Config.UseSimpleDataSorting>Use simple column sorting</BestApparel.Config.UseSimpleDataSorting>
+    <BestApparel.Config.CePenetrationShortValue>CE: short penetration format</BestApparel.Config.CePenetrationShortValue>
+</LanguageData>

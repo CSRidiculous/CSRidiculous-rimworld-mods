@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    一个最小可用的 ThingDef。
+    刻意不继承任何原版 Abstract 模板，避免因版本变动导致 ParentName 失效。
+    贴图直接复用原版白银的路径，省去自制美术资源。
+    thingClass 指向本 mod 编译出的 C# 类。
+  -->
+  <ThingDef>
+    <defName>HelloRimWorld_TestCube</defName>
+    <label>测试方块</label>
+    <description>用于验证 mod 加载与 C# 编译链路的测试物品。</description>
+    <thingClass>HelloRimWorld.ThingWithLogging</thingClass>
+
+    <category>Item</category>
+    <stackLimit>75</stackLimit>
+    <selectable>true</selectable>
+    <useHitPoints>true</useHitPoints>
+
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <MarketValue>10</MarketValue>
+      <Mass>0.5</Mass>
+      <Flammability>0.2</Flammability>
+    </statBases>
+
+    <graphicData>
+      <texPath>Things/Item/Resource/Silver</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.0</drawSize>
+    </graphicData>
+
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+    </comps>
+  </ThingDef>
+
+</Defs>

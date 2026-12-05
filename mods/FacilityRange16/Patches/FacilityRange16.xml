@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!--
+    目标：把所有设施的连接距离统一改成 16 格。
+
+    为什么是「两条独立操作 + success=Always」，而不是 Conditional 分支：
+      PatchOperationConditional 的判定是「整份文档里有没有匹配」，
+      不是「逐节点分支」—— 只要有一个设施写了 maxDistance，它就整体走 match 分支，
+      那些没写 maxDistance 的设施永远不会被补上。这是个很容易写错的坑。
+      所以这里改成按节点过滤：Replace 处理已有的、Add 只处理缺字段的。
+      两条都可能匹配 0 个节点，用 success=Always 避免把匹配不到报成红字。
+
+    为什么要删 mustBePlacedAdjacent：
+      该字段为 true 时连接判定要求物理相邻，maxDistance 根本不参与计算。
+      只改距离不删它，13 件「贴边型」设施（数控机床、3D打印机、冷却塔等）毫无变化。
+
+    xpath 用通配写法不枚举 defName，后装模组只要标准声明 facility 即自动覆盖。
+  -->
+
+  <!-- 1/3：已有 maxDistance 的，全部改写成 16 -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ThingDef/comps/li[@Class="CompProperties_Facility"]/maxDistance</xpath>
+    <value>
+      <maxDistance>16</maxDistance>
+    </value>
+  </Operation>
+
+  <!-- 2/3：缺 maxDistance 的，补上 16（[not(maxDistance)] 保证不会和上一条重复写） -->
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/ThingDef/comps/li[@Class="CompProperties_Facility"][not(maxDistance)]</xpath>
+    <value>
+      <maxDistance>16</maxDistance>
+    </value>
+  </Operation>
+
+  <!-- 3/3：删掉贴边要求，让 16 格的判定真正生效 -->
+  <Operation Class="PatchOperationRemove">
+    <success>Always</success>
+    <xpath>Defs/ThingDef/comps/li[@Class="CompProperties_Facility"]/mustBePlacedAdjacent</xpath>
+  </Operation>
+
+</Patch>

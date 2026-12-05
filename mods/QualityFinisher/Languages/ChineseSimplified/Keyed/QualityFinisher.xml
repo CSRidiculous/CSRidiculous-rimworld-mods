@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <QualityFinisher.SettingsCategory>精工收尾</QualityFinisher.SettingsCategory>
+
+  <QualityFinisher.Setting.Enabled>启用精工收尾</QualityFinisher.Setting.Enabled>
+  <QualityFinisher.Setting.Enabled.Desc>关闭后所有建筑恢复原版行为，任何人都能建到底。</QualityFinisher.Setting.Enabled.Desc>
+
+  <QualityFinisher.Setting.AutoPick>未指定时自动选建造技能最高者</QualityFinisher.Setting.AutoPick>
+  <QualityFinisher.Setting.AutoPick.Desc>关闭后，只有你亲手点名的收尾者才会生效；没点名就谁都能完工。</QualityFinisher.Setting.AutoPick.Desc>
+
+  <QualityFinisher.Setting.Threshold>交棒阈值：{0}</QualityFinisher.Setting.Threshold>
+  <QualityFinisher.Setting.Hint>收尾者在建造中的任意有品质建筑上都能点选，设置的是全局值。</QualityFinisher.Setting.Hint>
+  <QualityFinisher.Setting.Hint.Desc>选中一个在建的有品质建筑，点命令栏里的「收尾者」按钮即可切换。</QualityFinisher.Setting.Hint.Desc>
+
+  <QualityFinisher.Setting.AutoRebuild>品质不达标时自动拆除重建</QualityFinisher.Setting.AutoRebuild>
+  <QualityFinisher.Setting.AutoRebuild.Desc>完工时品质低于目标，就挂上拆除标记让小人去拆，拆完在原位补回蓝图重新建。注意每次重建都要重新搬材料，拆除只返还一部分。</QualityFinisher.Setting.AutoRebuild.Desc>
+
+  <QualityFinisher.Setting.MinQuality>目标品质：{0}</QualityFinisher.Setting.MinQuality>
+  <QualityFinisher.Setting.MaxAttempts>同一格最多重建 {0} 次</QualityFinisher.Setting.MaxAttempts>
+  <QualityFinisher.Setting.RebuildCost>重建会真实消耗材料与工时</QualityFinisher.Setting.RebuildCost>
+  <QualityFinisher.Setting.RebuildCost.Desc>重试用尽后会保留当前建筑并给一条提示，不会无限烧资源。</QualityFinisher.Setting.RebuildCost.Desc>
+
+  <QualityFinisher.Gizmo.Label>收尾者：{0}</QualityFinisher.Gizmo.Label>
+  <QualityFinisher.Gizmo.Auto>收尾者：自动（{0}）</QualityFinisher.Gizmo.Auto>
+  <QualityFinisher.Gizmo.None>收尾者：不设限</QualityFinisher.Gizmo.None>
+  <QualityFinisher.Gizmo.Disabled>收尾者：已关闭</QualityFinisher.Gizmo.Disabled>
+  <QualityFinisher.Gizmo.Desc>有品质的建筑建到 {0} 时，其他人停手，由收尾者完成最后一锤 —— 品质按收尾者的建造技能结算。点击选择收尾者。</QualityFinisher.Gizmo.Desc>
+
+  <QualityFinisher.Menu.Auto>自动：建造技能最高者</QualityFinisher.Menu.Auto>
+  <QualityFinisher.Menu.Skill>建造</QualityFinisher.Menu.Skill>
+  <QualityFinisher.Menu.NoCandidates>当前没有可建造的殖民者</QualityFinisher.Menu.NoCandidates>
+
+  <QualityFinisher.RebuildGaveUp>{0} 重建 {2} 次后仍未达到{1}，已停止重试并保留当前建筑。</QualityFinisher.RebuildGaveUp>
+</LanguageData>

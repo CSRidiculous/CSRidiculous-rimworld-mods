@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- 1.7 起目标框架为 net10.0，注意 .0 不能省略 -->
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>RoyalPermitPoints</AssemblyName>
+    <RootNamespace>RoyalPermitPoints</RootNamespace>
+
+    <!-- 编译产物直接落到 mod 的 Assemblies/，且不再多套一层 net10.0 目录 -->
+    <OutputPath>..\Assemblies\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+
+  <!--
+    三个游戏程序集引用（Assembly-CSharp / UnityStubs / Waylith）
+    已在工作区根的 Directory.Build.props 中统一声明，此处无需重复。
+    本模组纯 Def 改写，不使用 Harmony。
+  -->
+
+</Project>

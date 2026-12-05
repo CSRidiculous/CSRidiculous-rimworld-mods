@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- ===== 基因装配机：弹出按钮 ===== -->
+  <RandomGeneAssistant.EjectGenepacks>弹出基因包</RandomGeneAssistant.EjectGenepacks>
+  <RandomGeneAssistant.EjectGenepacksDesc>弹出去重的基因包，方便出售。也可选择弹出全部外观类基因包。</RandomGeneAssistant.EjectGenepacksDesc>
+  <RandomGeneAssistant.EjectDuplicates>弹出重复基因包</RandomGeneAssistant.EjectDuplicates>
+  <RandomGeneAssistant.EjectCosmetic>弹出外观类基因包</RandomGeneAssistant.EjectCosmetic>
+  <RandomGeneAssistant.EjectCombined>弹出组合基因包</RandomGeneAssistant.EjectCombined>
+
+  <!-- ===== 弹出结果提示 ===== -->
+  <RandomGeneAssistant.NoDuplicates>没有重复的基因包。</RandomGeneAssistant.NoDuplicates>
+  <RandomGeneAssistant.NoCosmetic>没有外观类基因包。</RandomGeneAssistant.NoCosmetic>
+  <RandomGeneAssistant.NoCombined>没有组合基因包。</RandomGeneAssistant.NoCombined>
+  <RandomGeneAssistant.Ejected>已弹出 {0} 个基因包。</RandomGeneAssistant.Ejected>
+
+  <!-- ===== 基因库窗口 ===== -->
+  <RandomGeneAssistant.ViewLibrary>查看基因库</RandomGeneAssistant.ViewLibrary>
+  <RandomGeneAssistant.ViewLibraryDesc>打开基因库，查看全部基因的收集进度。</RandomGeneAssistant.ViewLibraryDesc>
+  <RandomGeneAssistant.LibraryTitle>基因库</RandomGeneAssistant.LibraryTitle>
+
+  <!-- ===== 基因库底部按钮 ===== -->
+  <RandomGeneAssistant.Cancel>取消</RandomGeneAssistant.Cancel>
+  <RandomGeneAssistant.Ignore>忽略</RandomGeneAssistant.Ignore>
+  <RandomGeneAssistant.Allow>允许</RandomGeneAssistant.Allow>
+  <RandomGeneAssistant.Visibility>显示过滤</RandomGeneAssistant.Visibility>
+  <RandomGeneAssistant.SaveAndClose>保存并关闭</RandomGeneAssistant.SaveAndClose>
+
+  <!-- ===== 基因分类（忽略 / 允许 与 显示过滤 共用） ===== -->
+  <RandomGeneAssistant.Cosmetic>外观类</RandomGeneAssistant.Cosmetic>
+  <RandomGeneAssistant.Positive>正面</RandomGeneAssistant.Positive>
+  <RandomGeneAssistant.Negative>负面</RandomGeneAssistant.Negative>
+  <RandomGeneAssistant.Archite>超凡基因</RandomGeneAssistant.Archite>
+  <RandomGeneAssistant.All>全部</RandomGeneAssistant.All>
+
+  <!-- ===== 显示过滤选项 ===== -->
+  <RandomGeneAssistant.ShowAll>显示全部基因</RandomGeneAssistant.ShowAll>
+  <RandomGeneAssistant.HideAcquired>隐藏已集齐的基因</RandomGeneAssistant.HideAcquired>
+  <RandomGeneAssistant.HideAcquiredPartial>隐藏已集齐和部分集齐的基因</RandomGeneAssistant.HideAcquiredPartial>
+  <RandomGeneAssistant.HideIgnored>隐藏已忽略的基因</RandomGeneAssistant.HideIgnored>
+  <RandomGeneAssistant.HideAcquiredIgnored>隐藏已集齐和已忽略的基因</RandomGeneAssistant.HideAcquiredIgnored>
+  <RandomGeneAssistant.HideAll>隐藏已集齐、部分集齐和已忽略的基因</RandomGeneAssistant.HideAll>
+
+  <!-- ===== 选中建筑时的信息行 ===== -->
+  <RandomGeneAssistant.FilledSlots>已占用槽位：{0}/{1}</RandomGeneAssistant.FilledSlots>
+
+  <!-- ===== 模组设置 ===== -->
+  <RandomGeneAssistant.Setting.OverrideSorting>覆盖异种胚芽排序</RandomGeneAssistant.Setting.OverrideSorting>
+  <RandomGeneAssistant.Setting.OverrideSortingDesc>按每组中影响力最大的基因排序，而不是按第一个基因。</RandomGeneAssistant.Setting.OverrideSortingDesc>
+  <RandomGeneAssistant.Setting.SinglesFirst>单基因包优先</RandomGeneAssistant.Setting.SinglesFirst>
+  <RandomGeneAssistant.Setting.SinglesFirstDesc>让只含一个基因的基因包排在列表最前。</RandomGeneAssistant.Setting.SinglesFirstDesc>
+  <RandomGeneAssistant.Setting.Saturation>背景色饱和度：{0}%</RandomGeneAssistant.Setting.Saturation>
+  <RandomGeneAssistant.Setting.AlternateColors>使用备选配色</RandomGeneAssistant.Setting.AlternateColors>
+  <RandomGeneAssistant.Setting.AlternateColorsDesc>用蓝、灰、绿替代红、黄、绿，适合对红绿色觉不敏感的人。</RandomGeneAssistant.Setting.AlternateColorsDesc>
+  <RandomGeneAssistant.Setting.SellFromBanks>允许出售基因库内的基因包</RandomGeneAssistant.Setting.SellFromBanks>
+  <RandomGeneAssistant.Setting.SellFromBanksDesc>交易时可直接出售存放在基因库里的基因包，无需先取出来。</RandomGeneAssistant.Setting.SellFromBanksDesc>
+
+</LanguageData>

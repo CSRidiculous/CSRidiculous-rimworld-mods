@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Hello RimWorld</name>
+  <author>CSR</author>
+  <packageId>CSR.HelloRimWorld</packageId>
+  <description>RimWorld 1.7 开发环境验证用模组。
+
+用于确认三件事：
+1. XML 定义能被游戏加载
+2. C# 程序集能被编译并被游戏识别
+3. Def 中的 thingClass 能正确指向自定义 C# 类
+
+若在游戏内物品列表找到「测试方块」，且 Player.log 中出现 [HelloRimWorld] 日志，即表示整条开发链路通畅。</description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+</ModMetaData>

@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>VOEPowerGridCapacityFix</AssemblyName>
+    <RootNamespace>VOEPowerGridCapacityFix</RootNamespace>
+
+    <OutputPath>..\Assemblies\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+
+  <!--
+    本模组是 VOEPowerGrid 的补丁，必须引用上游程序集才能按类型打补丁：
+
+    · Outposts.dll        —— VEF Core 2023507013 的 1.7 目录（基类 Outpost、TotalSkill）
+                             三个游戏程序集（Assembly-CSharp / UnityStubs / Waylith）
+                             与 0Harmony 已由工作区 Directory.Build.props 统一引用。
+    · VOE Power Grid.dll  —— 发电扩展 2915686437，该模组没有 1.7 目录，
+                             游戏在 1.7 下回退到 1.6/Assemblies（Player.log 里也标着
+                             「incompatible version」但依然启用），故此处指向 1.6。
+
+    Private=false：运行时由上游模组自己加载，不能打进本模组的 Assemblies。
+  -->
+  <ItemGroup>
+    <Reference Include="Outposts">
+      <HintPath>$(WorkshopDir)\2023507013\1.7\Assemblies\Outposts.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="VOE Power Grid">
+      <HintPath>$(WorkshopDir)\2915686437\1.6\Assemblies\VOE Power Grid.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>

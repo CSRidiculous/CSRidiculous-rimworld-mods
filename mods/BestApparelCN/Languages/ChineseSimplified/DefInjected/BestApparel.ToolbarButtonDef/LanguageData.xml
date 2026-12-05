@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <ButtonOpenFilters.label>筛选…</ButtonOpenFilters.label>
+    <ButtonOpenColumns.label>显示列…</ButtonOpenColumns.label>
+    <ButtonOpenSorting.label>排序…</ButtonOpenSorting.label>
+    <ButtonPresets.label>预设</ButtonPresets.label>
+    <ButtonOpenFitting.label>试衣间</ButtonOpenFitting.label>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!--
+    Patch 链路验证：在 Def 载入后，把自家物品的市场价值从 10 改成 42。
+    如果游戏内该物品显示价值为 42，说明 PatchOperations 正常执行。
+  -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="HelloRimWorld_TestCube"]/statBases/MarketValue</xpath>
+    <value>
+      <MarketValue>42</MarketValue>
+    </value>
+  </Operation>
+
+</Patch>

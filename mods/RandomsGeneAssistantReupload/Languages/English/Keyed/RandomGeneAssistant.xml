@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- ===== Gene assembler: eject gizmo ===== -->
+  <RandomGeneAssistant.EjectGenepacks>Eject Genepacks</RandomGeneAssistant.EjectGenepacks>
+  <RandomGeneAssistant.EjectGenepacksDesc>Ejects all duplicate genepacks for ease of selling. Contains an option to eject all cosmetic genepacks.</RandomGeneAssistant.EjectGenepacksDesc>
+  <RandomGeneAssistant.EjectDuplicates>Eject Duplicates</RandomGeneAssistant.EjectDuplicates>
+  <RandomGeneAssistant.EjectCosmetic>Eject Cosmetic</RandomGeneAssistant.EjectCosmetic>
+  <RandomGeneAssistant.EjectCombined>Eject Combined Genepacks</RandomGeneAssistant.EjectCombined>
+
+  <!-- ===== Eject result messages ===== -->
+  <RandomGeneAssistant.NoDuplicates>No duplicate genepacks.</RandomGeneAssistant.NoDuplicates>
+  <RandomGeneAssistant.NoCosmetic>No cosmetic genepacks.</RandomGeneAssistant.NoCosmetic>
+  <RandomGeneAssistant.NoCombined>No combined genepacks.</RandomGeneAssistant.NoCombined>
+  <RandomGeneAssistant.Ejected>Ejected {0} genepacks.</RandomGeneAssistant.Ejected>
+
+  <!-- ===== Gene library dialog ===== -->
+  <RandomGeneAssistant.ViewLibrary>View Library</RandomGeneAssistant.ViewLibrary>
+  <RandomGeneAssistant.ViewLibraryDesc>Open the gene library.</RandomGeneAssistant.ViewLibraryDesc>
+  <RandomGeneAssistant.LibraryTitle>Gene Library</RandomGeneAssistant.LibraryTitle>
+
+  <!-- ===== Gene library footer buttons ===== -->
+  <RandomGeneAssistant.Cancel>Cancel</RandomGeneAssistant.Cancel>
+  <RandomGeneAssistant.Ignore>Ignore</RandomGeneAssistant.Ignore>
+  <RandomGeneAssistant.Allow>Allow</RandomGeneAssistant.Allow>
+  <RandomGeneAssistant.Visibility>Switch Visibility</RandomGeneAssistant.Visibility>
+  <RandomGeneAssistant.SaveAndClose>Save and Close</RandomGeneAssistant.SaveAndClose>
+
+  <!-- ===== Gene categories (shared by Ignore/Allow and visibility) ===== -->
+  <RandomGeneAssistant.Cosmetic>Cosmetic</RandomGeneAssistant.Cosmetic>
+  <RandomGeneAssistant.Positive>Positive</RandomGeneAssistant.Positive>
+  <RandomGeneAssistant.Negative>Negative</RandomGeneAssistant.Negative>
+  <RandomGeneAssistant.Archite>Archite</RandomGeneAssistant.Archite>
+  <RandomGeneAssistant.All>All</RandomGeneAssistant.All>
+
+  <!-- ===== Visibility options ===== -->
+  <RandomGeneAssistant.ShowAll>Show all genes</RandomGeneAssistant.ShowAll>
+  <RandomGeneAssistant.HideAcquired>Hide fully acquired genes</RandomGeneAssistant.HideAcquired>
+  <RandomGeneAssistant.HideAcquiredPartial>Hide fully and partially acquired genes</RandomGeneAssistant.HideAcquiredPartial>
+  <RandomGeneAssistant.HideIgnored>Hide ignored genes</RandomGeneAssistant.HideIgnored>
+  <RandomGeneAssistant.HideAcquiredIgnored>Hide fully acquired and ignored genes</RandomGeneAssistant.HideAcquiredIgnored>
+  <RandomGeneAssistant.HideAll>Hide fully, partially acquired and ignored genes</RandomGeneAssistant.HideAll>
+
+  <!-- ===== Inspect string ===== -->
+  <RandomGeneAssistant.FilledSlots>Filled Slots: {0}/{1}</RandomGeneAssistant.FilledSlots>
+
+  <!-- ===== Mod settings ===== -->
+  <RandomGeneAssistant.Setting.OverrideSorting>Override xenogerm sorting</RandomGeneAssistant.Setting.OverrideSorting>
+  <RandomGeneAssistant.Setting.OverrideSortingDesc>Sorts the genes in the gene assembler menu by the most impactful gene in a set, rather than the first gene.</RandomGeneAssistant.Setting.OverrideSortingDesc>
+  <RandomGeneAssistant.Setting.SinglesFirst>Sort single genes first</RandomGeneAssistant.Setting.SinglesFirst>
+  <RandomGeneAssistant.Setting.SinglesFirstDesc>Sorts single genes to be first in the gene assembler.</RandomGeneAssistant.Setting.SinglesFirstDesc>
+  <RandomGeneAssistant.Setting.Saturation>Background Saturation: {0}%</RandomGeneAssistant.Setting.Saturation>
+  <RandomGeneAssistant.Setting.AlternateColors>Alternate colors</RandomGeneAssistant.Setting.AlternateColors>
+  <RandomGeneAssistant.Setting.AlternateColorsDesc>Activates an alternate color scheme (blue / gray / green) for red-green color blindness.</RandomGeneAssistant.Setting.AlternateColorsDesc>
+  <RandomGeneAssistant.Setting.SellFromBanks>Sell from genebanks</RandomGeneAssistant.Setting.SellFromBanks>
+  <RandomGeneAssistant.Setting.SellFromBanksDesc>Allows selling genepacks directly from genebanks.</RandomGeneAssistant.Setting.SellFromBanksDesc>
+
+</LanguageData>

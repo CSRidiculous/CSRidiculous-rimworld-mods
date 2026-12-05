@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <BestApparel.Control.UseAllThings>显示：全部</BestApparel.Control.UseAllThings>
+    <BestApparel.Control.UseAllThings.Tooltip>显示游戏里所有已注册的物品</BestApparel.Control.UseAllThings.Tooltip>
+    <BestApparel.Control.UseCraftableThings>显示：可制作</BestApparel.Control.UseCraftableThings>
+    <BestApparel.Control.UseCraftableThings.Tooltip>只显示出现在工作台配方里的物品</BestApparel.Control.UseCraftableThings.Tooltip>
+
+    <BestApparel.Btn.Defaults>全部恢复默认</BestApparel.Btn.Defaults>
+    <BestApparel.Btn.Defaults.Tooltip>把当前标签页的列、筛选与排序权重全部还原为默认值</BestApparel.Btn.Defaults.Tooltip>
+
+    <BestApparel.Btn.Utility.None>无</BestApparel.Btn.Utility.None>
+    <BestApparel.Btn.Utility.Default>默认</BestApparel.Btn.Utility.Default>
+    <BestApparel.Btn.Utility.All>全部</BestApparel.Btn.Utility.All>
+
+    <BestApparel.Label.Columns>显示列：</BestApparel.Label.Columns>
+    <BestApparel.Label.Columns.Tooltip>表格中要显示哪些列</BestApparel.Label.Columns.Tooltip>
+
+    <BestApparel.Label.Sorting>排序权重：</BestApparel.Label.Sorting>
+    <BestApparel.Label.Sorting.Tooltip>这里只会列出「显示列」中已勾选的属性。
+        滑块表示该属性的权重（数值越大越重要）。
+        数值越小越好的属性请勾选反向。
+        权重设为 -10 表示完全不参与排序。</BestApparel.Label.Sorting.Tooltip>
+
+    <BestApparel.FilterType.Layer>服装层：</BestApparel.FilterType.Layer>
+    <BestApparel.FilterType.Layer.Tooltip>按服装层筛选：
+        有勾选项时，物品必须同时包含全部勾选层。
+        有叉选项时，物品不能包含该层。</BestApparel.FilterType.Layer.Tooltip>
+
+    <BestApparel.FilterType.BodyPart>身体部位组：</BestApparel.FilterType.BodyPart>
+    <BestApparel.FilterType.BodyPart.Tooltip>按覆盖的身体部位组筛选（选项只列出当前种族身上真实存在的组）：
+        有勾选项时，物品必须同时覆盖全部勾选部位。
+        有叉选项时，物品不能覆盖该部位——按「实际覆盖」判定，
+        只写了 FullHead 的防毒面具同样会被「眼睛」排除。
+        注意这些是「组」不是单个部位：例如「额部」= UpperHead（头、颅骨、脑、双耳），
+        「头部」= FullHead（再加上双眼、鼻、颌）。</BestApparel.FilterType.BodyPart.Tooltip>
+
+    <BestApparel.FilterType.Category>分类：</BestApparel.FilterType.Category>
+    <BestApparel.FilterType.Category.Tooltip>按物品分类筛选：
+        有勾选项时，物品必须同时属于全部勾选分类。
+        有叉选项时，物品不能属于该分类。</BestApparel.FilterType.Category.Tooltip>
+
+    <BestApparel.FilterType.Stuff>材料：</BestApparel.FilterType.Stuff>
+    <BestApparel.FilterType.Stuff.Tooltip>按可用材料筛选：
+        有勾选项时，只显示能用该材料制作的物品。
+        有叉选项时，只显示不能用该材料制作的物品。</BestApparel.FilterType.Stuff.Tooltip>
+
+    <BestApparel.FilterType.WeaponClass>武器类别：</BestApparel.FilterType.WeaponClass>
+    <BestApparel.FilterType.WeaponClass.Tooltip>按武器类别筛选：
+        有勾选项时，物品必须同时属于全部勾选类别。
+        有叉选项时，物品不能属于该类别。</BestApparel.FilterType.WeaponClass.Tooltip>
+
+    <BestApparel.WindowTitle.Fitting>试衣间</BestApparel.WindowTitle.Fitting>
+    <BestApparel.WindowTitle.Fitting.Tooltip>左侧是「身体部位 × 服装层」网格，同一部位的不同层可以叠穿；空格子显示为「空闲」。
+        点部位标题 = 浏览能覆盖该部位的全部装备；点某一层 = 只看这一个格子。
+        冲突判定完全沿用原版规则（CanWearTogether），但按**当前殖民者自己的身体**计算：
+        不同种族的身体部位分组不同，同样两件装备的结论可能不同——
+        例如人类的颅骨/脑同时带「眼部」标签，沃芬族的不带，所以「矩阵耳机 + 原型信号激励器」人类冲突、沃芬可共存。
+        因此请先点「从殖民者载入…」；未选殖民者时一律按人类判定，标题栏会标黄提示。
+        右侧灰色项表示会顶掉已穿装备，提示里会列出具体是哪几件。</BestApparel.WindowTitle.Fitting.Tooltip>
+    <BestApparel.Label.SelectApparel>从右侧选择一件 →</BestApparel.Label.SelectApparel>
+    <BestApparel.Fitting.Label.BodyPawn>判定对象：{0}（{1}）</BestApparel.Fitting.Label.BodyPawn>
+    <BestApparel.Fitting.Label.BodyHuman>未选择殖民者，按人类体型判定</BestApparel.Fitting.Label.BodyHuman>
+    <BestApparel.Fitting.Label.SlotFree>空闲</BestApparel.Fitting.Label.SlotFree>
+    <BestApparel.Fitting.Button.Remove>移除这件装备</BestApparel.Fitting.Button.Remove>
+    <BestApparel.Fitting.Button.RemoveAll>清空</BestApparel.Fitting.Button.RemoveAll>
+    <BestApparel.Fitting.Button.RemoveAll.Tooltip>移除覆盖该部位的全部装备（所有层一起清）</BestApparel.Fitting.Button.RemoveAll.Tooltip>
+    <BestApparel.Fitting.Button.Clear>全部重置</BestApparel.Fitting.Button.Clear>
+    <BestApparel.Fitting.Button.Clear.Tooltip>清空整套搭配，并把判定体型恢复为人类</BestApparel.Fitting.Button.Clear.Tooltip>
+    <BestApparel.Fitting.Button.FromPawn>从殖民者载入…</BestApparel.Fitting.Button.FromPawn>
+    <BestApparel.Fitting.Button.FromPawn.Tooltip>载入某位殖民者身上的装备，并按该殖民者的体型判定冲突</BestApparel.Fitting.Button.FromPawn.Tooltip>
+    <BestApparel.Button.Fitting.AddToSlot>+</BestApparel.Button.Fitting.AddToSlot>
+    <BestApparel.Button.Fitting.AddToSlot.Tooltip>加入左侧槽位</BestApparel.Button.Fitting.AddToSlot.Tooltip>
+    <BestApparel.Tip.Fitting.SlotOccupied>穿上它会替换掉别的装备</BestApparel.Tip.Fitting.SlotOccupied>
+    <BestApparel.Tip.Fitting.SlotOccupied.Tooltip>穿上它会替换掉：</BestApparel.Tip.Fitting.SlotOccupied.Tooltip>
+    <BestApparel.Fitting.Label.Sown>当前：{0}</BestApparel.Fitting.Label.Sown>
+    <BestApparel.Fitting.Label.Sown.Part>（部位：{0}）</BestApparel.Fitting.Label.Sown.Part>
+    <BestApparel.Fitting.Button.Pin>钉住汇总</BestApparel.Fitting.Button.Pin>
+    <BestApparel.Fitting.Button.Pin.Tooltip>把当前搭配以信件形式钉在屏幕上</BestApparel.Fitting.Button.Pin.Tooltip>
+    <BestApparel.Fitting.Letter.Totals>试衣间</BestApparel.Fitting.Letter.Totals>
+    <BestApparel.Fitting.Letter.Totals.Remove>卸下装备：</BestApparel.Fitting.Letter.Totals.Remove>
+    <BestApparel.Fitting.Letter.Totals.Add>穿上装备：</BestApparel.Fitting.Letter.Totals.Add>
+
+    <BestApparel.Preset.SaveCurrentAs>保存当前配置…</BestApparel.Preset.SaveCurrentAs>
+    <BestApparel.Preset.SaveCurrent>保存当前配置</BestApparel.Preset.SaveCurrent>
+    <BestApparel.Preset.Remove>删除</BestApparel.Preset.Remove>
+    <BestApparel.Preset.Override>覆盖预设「{0}」？</BestApparel.Preset.Override>
+    <BestApparel.Preset.Override.Ok>覆盖</BestApparel.Preset.Override.Ok>
+    <BestApparel.Preset.Delete>删除预设「{0}」？</BestApparel.Preset.Delete>
+    <BestApparel.Preset.Delete.Ok>删除</BestApparel.Preset.Delete.Ok>
+
+    <BestApparel.SettingsCategory>最佳装备（BestApparel）</BestApparel.SettingsCategory>
+
+    <BestApparel.Race.Button>种族：{0}</BestApparel.Race.Button>
+    <BestApparel.Race.Button.Tooltip>选择用哪个种族的身体来判定「能不能穿」与「是否冲突」。
+        不同种族的部位分组不同，同样两件装备的结论可能不同。试衣间里载入殖民者后以该殖民者为准。</BestApparel.Race.Button.Tooltip>
+
+    <BestApparel.Stat.MeleeAvgDamage>平均伤害</BestApparel.Stat.MeleeAvgDamage>
+    <BestApparel.Stat.CE_RangedDamage>伤害（远程）</BestApparel.Stat.CE_RangedDamage>
+    <BestApparel.Stat.CE_Ammo>弹药类型</BestApparel.Stat.CE_Ammo>
+    <BestApparel.Stat.CeRangedRecoilPattern>后坐力形态</BestApparel.Stat.CeRangedRecoilPattern>
+    <BestApparel.Stat.CeRangedWarmupTime>瞄准时间</BestApparel.Stat.CeRangedWarmupTime>
+    <BestApparel.Stat.CeRangedMuzzleFlashScale>枪口火焰大小</BestApparel.Stat.CeRangedMuzzleFlashScale>
+    <BestApparel.Stat.CeRangedReloadTime>装填时间</BestApparel.Stat.CeRangedReloadTime>
+    <BestApparel.Stat.CeRangedAmmoSpeed>弹速</BestApparel.Stat.CeRangedAmmoSpeed>
+
+    <BestApparel.Config.DoNotSortColumns>不自动排序列</BestApparel.Config.DoNotSortColumns>
+    <BestApparel.Config.UseSimpleDataSorting>使用简单的列排序</BestApparel.Config.UseSimpleDataSorting>
+    <BestApparel.Config.CePenetrationShortValue>CE：穿透数值使用简短格式</BestApparel.Config.CePenetrationShortValue>
+</LanguageData>

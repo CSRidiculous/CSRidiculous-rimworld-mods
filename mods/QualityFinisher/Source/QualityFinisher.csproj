@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>QualityFinisher</AssemblyName>
+    <RootNamespace>QualityFinisher</RootNamespace>
+
+    <OutputPath>..\Assemblies\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+
+  <!--
+    本模组只打原版（RimWorld 1.7 / .NET 10）的补丁，不引用任何第三方模组的程序集。
+    三个游戏程序集（Assembly-CSharp / UnityStubs / Waylith）与 0Harmony
+    均由工作区 Directory.Build.props 统一引用，此处无需重复声明。
+  -->
+
+</Project>

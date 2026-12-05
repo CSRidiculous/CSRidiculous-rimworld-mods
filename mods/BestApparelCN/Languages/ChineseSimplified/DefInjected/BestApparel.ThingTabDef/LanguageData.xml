@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <Apparel.label>服装</Apparel.label>
+    <Ranged.label>远程武器</Ranged.label>
+    <Melee.label>近战武器</Melee.label>
+    <Materials.label>材料</Materials.label>
+</LanguageData>

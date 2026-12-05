@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>SprayTransferForWolfeinRace</AssemblyName>
+    <RootNamespace>SprayTransferForWolfeinRace</RootNamespace>
+
+    <OutputPath>..\Assemblies\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+
+  <!--
+    Ancot Library（2988801276）只标到 1.6，1.7 下游戏会回退加载 1.6/Assemblies，
+    所以 HintPath 指向 1.6。Wolfein Race 的超重型火力平台用的三门炮全部由
+    AncotLibrary.CompTurretGun_Custom 驱动，补丁要按类型打，必须引用它。
+
+    三个游戏程序集（Assembly-CSharp / UnityStubs / Waylith）与 0Harmony
+    已由工作区 Directory.Build.props 统一引用。
+
+    Private=false：运行时由 Ancot Library 自己加载，不能打进本模组的 Assemblies。
+  -->
+  <ItemGroup>
+    <Reference Include="AncotLibrary">
+      <HintPath>$(WorkshopDir)\2988801276\1.6\Assemblies\AncotLibrary.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>

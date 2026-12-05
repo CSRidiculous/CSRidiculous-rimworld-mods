@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <QualityFinisher.SettingsCategory>Quality Finisher</QualityFinisher.SettingsCategory>
+
+  <QualityFinisher.Setting.Enabled>Enable Quality Finisher</QualityFinisher.Setting.Enabled>
+  <QualityFinisher.Setting.Enabled.Desc>When disabled, buildings behave exactly like vanilla - anyone can finish them.</QualityFinisher.Setting.Enabled.Desc>
+
+  <QualityFinisher.Setting.AutoPick>Auto-pick the best builder when nobody is assigned</QualityFinisher.Setting.AutoPick>
+  <QualityFinisher.Setting.AutoPick.Desc>When disabled, only a manually assigned finisher has any effect; otherwise anyone may finish.</QualityFinisher.Setting.AutoPick.Desc>
+
+  <QualityFinisher.Setting.Threshold>Hand-over threshold: {0}</QualityFinisher.Setting.Threshold>
+  <QualityFinisher.Setting.Hint>The finisher is chosen from any in-progress building that has quality. The setting is global.</QualityFinisher.Setting.Hint>
+  <QualityFinisher.Setting.Hint.Desc>Select an in-progress quality building and click the Finisher button in the command bar.</QualityFinisher.Setting.Hint.Desc>
+
+  <QualityFinisher.Setting.AutoRebuild>Rebuild automatically when quality falls short</QualityFinisher.Setting.AutoRebuild>
+  <QualityFinisher.Setting.AutoRebuild.Desc>If a finished building rolls below the target quality, it gets a deconstruct designation; once torn down, the blueprint is placed back on the same cell. Each rebuild costs fresh materials - deconstruction only refunds part of them.</QualityFinisher.Setting.AutoRebuild.Desc>
+
+  <QualityFinisher.Setting.MinQuality>Target quality: {0}</QualityFinisher.Setting.MinQuality>
+  <QualityFinisher.Setting.MaxAttempts>Rebuild at most {0} time(s) per cell</QualityFinisher.Setting.MaxAttempts>
+  <QualityFinisher.Setting.RebuildCost>Rebuilding really costs materials and work</QualityFinisher.Setting.RebuildCost>
+  <QualityFinisher.Setting.RebuildCost.Desc>When attempts run out, the current building is kept and a message is shown - it will not burn resources forever.</QualityFinisher.Setting.RebuildCost.Desc>
+
+  <QualityFinisher.Gizmo.Label>Finisher: {0}</QualityFinisher.Gizmo.Label>
+  <QualityFinisher.Gizmo.Auto>Finisher: auto ({0})</QualityFinisher.Gizmo.Auto>
+  <QualityFinisher.Gizmo.None>Finisher: unrestricted</QualityFinisher.Gizmo.None>
+  <QualityFinisher.Gizmo.Disabled>Finisher: disabled</QualityFinisher.Gizmo.Disabled>
+  <QualityFinisher.Gizmo.Desc>Quality buildings stop at {0} and only the finisher lays the last brick - quality is rolled from the finisher's Construction skill. Click to choose the finisher.</QualityFinisher.Gizmo.Desc>
+
+  <QualityFinisher.Menu.Auto>Auto: the best builder</QualityFinisher.Menu.Auto>
+  <QualityFinisher.Menu.Skill>Construction</QualityFinisher.Menu.Skill>
+  <QualityFinisher.Menu.NoCandidates>No colonist can construct right now</QualityFinisher.Menu.NoCandidates>
+
+  <QualityFinisher.RebuildGaveUp>{0} was rebuilt {2} time(s) and still fell short of {1}. Giving up and keeping the current one.</QualityFinisher.RebuildGaveUp>
+</LanguageData>

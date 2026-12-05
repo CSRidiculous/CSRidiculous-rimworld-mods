@@ -1,0 +1,52 @@
+<Project>
+  <!--
+    公开发布仓的共享编译配置。
+
+    与私有工作区的区别：这里不写死任何机器路径，改为从环境变量读取：
+      RIMWORLD_DIR           RimWorld 安装目录（含 Assembly-CSharp.dll）
+      RIMWORLD_WORKSHOP_DIR  steamapps\workshop\content\294100
+    设置方法见 BUILDING.md。
+  -->
+  <PropertyGroup>
+    <RimWorldDir Condition="'$(RimWorldDir)' == ''">$(RIMWORLD_DIR)</RimWorldDir>
+    <WorkshopDir Condition="'$(WorkshopDir)' == ''">$(RIMWORLD_WORKSHOP_DIR)</WorkshopDir>
+
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+
+    <!-- 产物直接落进模组的 Assemblies/，不再多套一层 net10.0 目录 -->
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <!-- RimWorld 不读 .deps.json -->
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>none</DebugType>
+    <NoWarn>$(NoWarn);CS0169;CS0649;CS0414</NoWarn>
+  </PropertyGroup>
+
+  <Target Name="RequireRimWorldDir" BeforeTargets="BeforeBuild" Condition="'$(RimWorldDir)' == ''">
+    <Error Text="RimWorldDir 未设置。请把环境变量 RIMWORLD_DIR 指向 RimWorld 安装目录（含 Assembly-CSharp.dll 的那一层），见 BUILDING.md。" />
+  </Target>
+
+  <!-- 1.7 的三个参考程序集，全部在游戏根目录 -->
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(RimWorldDir)\Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityStubs">
+      <HintPath>$(RimWorldDir)\UnityStubs.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Waylith">
+      <HintPath>$(RimWorldDir)\Waylith.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- Harmony 来自创意工坊（运行时由 Harmony Mod 自己加载，故 Private=false） -->
+  <ItemGroup Condition="'$(WorkshopDir)' != ''">
+    <Reference Include="0Harmony">
+      <HintPath>$(WorkshopDir)\2009463077\1.7\Assemblies\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

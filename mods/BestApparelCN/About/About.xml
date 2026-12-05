@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>BestApparel CN — 最佳装备（1.7 重编译 / 全汉化 / 冲突判定修复）</name>
+  <author>Johnson1893, Relvl (原版) / CSR (1.7 移植、汉化与修复)</author>
+  <packageId>CSR.BestApparelCN</packageId>
+  <url>https://steamcommunity.com/sharedfiles/filedetails/?id=2946961833</url>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+
+  <description><![CDATA[
+按服装层、身体部位和任意属性对比全游戏（含所有模组）的装备，找出每个槽位里真正最好的那一件。
+
+本版基于 BestApparel（Johnson1893 / Relvl，id 2946961833）源码，做了三件事：
+
+【1】1.7 原生重编译
+    上游只有 net472 程序集，靠 Unity 垫片在 1.7 上跑。本版直接用 net10.0 编译，
+    版本号声明为 1.7，不再出现黄色「可能不受支持」警告。
+
+【2】完全汉化
+    界面全部词条、按钮、提示、预设对话框、设置项均为简体中文；
+    页签与工具栏标签走 DefInjected，可在语言设置里正常切换回英文。
+
+【3】修复装备筛选与冲突判定
+    · 部位筛选按「实际覆盖」判定，而不是只看 def 里声明的组。
+      原版同一个部位可以同时属于多个组（人类的眼睛同时属于 FullHead 和 Eyes），
+      所以只声明 FullHead 的防毒面具 / 全脸面罩实际上盖住了眼部，
+      旧版按声明列表比对，导致「禁用眼部却仍显示面具」，也让「勾选眼部」漏掉全脸装备。
+    · 试衣间的槽位改为 (身体部位 × 服装层)。同一部位的不同层可以合法叠穿
+      （内衬 / 中间层 / 外层 / 腰带），旧版把整块部位当成一个槽位，
+      清除时会连不同层的合法搭配一起删掉。
+    · 冲突判定改用当前载入的殖民者自己的体型，而不是写死的人类体型。
+      混血、外星种族、机械族改造体等自定义 BodyDef 现在能算对。
+    · 该体型上穿不了的装备（部位缺失）不再进入候选列表。
+    · 冲突项会明确列出「将被替换掉的具体装备」，而不是只标一个灰。
+
+⚠ 必须停用创意工坊原版 BestApparel，两者 def 名称相同，同时启用会报重复 def。
+  ]]></description>
+
+  <modDependencies>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+    <li>Ludeon.RimWorld.Ideology</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+  </loadAfter>
+</ModMetaData>
